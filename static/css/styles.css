@@ -1,0 +1,65 @@
+/* Дополнительные стили */
+
+#progress-bar {
+    transition: width 0.3s ease;
+}
+
+#results-table {
+    font-size: 0.875rem;
+}
+
+#results-table th {
+    position: sticky;
+    top: 0;
+    background-color: #f9fafb;
+    z-index: 10;
+}
+
+#results-table td {
+    max-width: 200px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+#results-table td:hover {
+    white-space: normal;
+    word-wrap: break-word;
+}
+
+/* Анимация загрузки */
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
+.loading {
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Tom Select кастомизация */
+.ts-control {
+    border-color: #d1d5db;
+    border-radius: 0.375rem;
+    padding: 0.5rem;
+}
+
+.ts-control.focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.ts-dropdown {
+    border-color: #d1d5db;
+    border-radius: 0.375rem;
+}
+
+.ts-dropdown .active {
+    background-color: #3b82f6;
+    color: white;
+}
+
