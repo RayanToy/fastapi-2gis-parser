@@ -204,16 +204,6 @@ docker-compose up -d
 docker-compose down
 ```
 
-## Требования
-
-- Python 3.9+
-- Chrome/Chromium браузер
-- ChromeDriver (или использование webdriver-manager)
-
-## Лицензия
-
-MIT
-
 ## Автор
 
 2GIS Parser Team
